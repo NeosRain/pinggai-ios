@@ -1,0 +1,30 @@
+{
+  "light": {
+    "canvas": "#f4f5f7",
+    "surface": "#ffffff",
+    "muted": "#646a73",
+    "accent": "#2f5bd3",
+    "navText": "black",
+    "tabBorder": "black",
+    "scheduleIcon": "static/tabbar/schedule-light.png",
+    "scheduleIconActive": "static/tabbar/schedule-light-active.png",
+    "campusIcon": "static/tabbar/campus-light.png",
+    "campusIconActive": "static/tabbar/campus-light-active.png",
+    "meIcon": "static/tabbar/me-light.png",
+    "meIconActive": "static/tabbar/me-light-active.png"
+  },
+  "dark": {
+    "canvas": "#0f1115",
+    "surface": "#17191e",
+    "muted": "#9097a3",
+    "accent": "#7aa2ff",
+    "navText": "white",
+    "tabBorder": "white",
+    "scheduleIcon": "static/tabbar/schedule-dark.png",
+    "scheduleIconActive": "static/tabbar/schedule-dark-active.png",
+    "campusIcon": "static/tabbar/campus-dark.png",
+    "campusIconActive": "static/tabbar/campus-dark-active.png",
+    "meIcon": "static/tabbar/me-dark.png",
+    "meIconActive": "static/tabbar/me-dark-active.png"
+  }
+}

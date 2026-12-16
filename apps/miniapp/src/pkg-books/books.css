@@ -1,0 +1,60 @@
+.books-page, .books-section, .books-form, .books-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tl-space-3);
+}
+
+.books-page { gap: var(--tl-space-4); }
+.books-section {
+  padding: var(--tl-space-4) 0;
+  border-top: var(--tl-hairline) solid var(--tl-line);
+}
+
+.books-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--tl-space-2); }
+.books-actions > * { min-width: 0; }
+.books-grow { flex: 1 1 140px; }
+.books-title { display: block; font-size: 16px; font-weight: 600; overflow-wrap: anywhere; }
+.books-caption { display: block; color: var(--tl-muted); font-size: 13px; overflow-wrap: anywhere; }
+.books-note { white-space: pre-wrap; overflow-wrap: anywhere; }
+.books-price { color: var(--tl-accent-text); font-weight: 600; font-variant-numeric: tabular-nums; }
+.books-danger { color: var(--tl-danger); }
+.books-active { border: var(--tl-hairline) solid var(--tl-accent-text); color: var(--tl-accent-text); }
+.books-notice { display: flex; flex-direction: column; align-items: flex-start; gap: var(--tl-space-2); padding: var(--tl-space-2) 0; }
+
+.books-field-group { gap: var(--tl-space-2); }
+.books-notes-toggle { box-sizing: border-box; width: 100%; }
+.books-field {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: var(--tl-touch);
+  padding: var(--tl-space-2) var(--tl-space-3);
+  border-radius: var(--tl-radius-button);
+  background: var(--tl-control);
+  color: var(--tl-fg);
+  font-size: 15px;
+  line-height: 1.5;
+}
+.books-area { height: 100px; }
+
+.books-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--tl-space-3);
+  padding: var(--tl-space-3) 0;
+  border-bottom: var(--tl-hairline) solid var(--tl-line);
+}
+.books-card-open:active { background: var(--tl-control); }
+.books-card-content { flex: 1; min-width: 0; }
+.books-cover, .books-photo {
+  display: block;
+  flex: none;
+  border-radius: var(--tl-radius-label);
+  background: var(--tl-control);
+}
+.books-cover { width: 50px; height: 68px; }
+.books-photo { width: 92px; height: 104px; }
+.books-reservation {
+  padding: var(--tl-space-3);
+  border-radius: var(--tl-radius-group);
+  background: var(--tl-control);
+}

@@ -1,0 +1,52 @@
+{
+  "pages": [
+    { "path": "pages/index/index", "style": { "navigationBarTitleText": "课表" } },
+    { "path": "pages/campus/index", "style": { "navigationBarTitleText": "校园" } },
+    { "path": "pages/me/index", "style": { "navigationBarTitleText": "我的" } },
+    { "path": "pages/legal/index", "style": { "navigationBarTitleText": "法律文件" } }
+  ],
+  // #ifdef COMMUNITY
+  "subPackages": [
+    {
+      "root": "pkg-community",
+      "pages": [
+        { "path": "index", "style": { "navigationBarTitleText": "社区" } },
+        { "path": "board", "style": { "navigationBarTitleText": "圈子" } },
+        { "path": "topic", "style": { "navigationBarTitleText": "话题" } },
+        { "path": "directory", "style": { "navigationBarTitleText": "圈子目录" } },
+        { "path": "post", "style": { "navigationBarTitleText": "帖子详情" } },
+        { "path": "profile", "style": { "navigationBarTitleText": "个人主页" } },
+        { "path": "compose", "style": { "navigationBarTitleText": "发帖" } },
+        { "path": "rules", "style": { "navigationBarTitleText": "社区准则" } },
+        { "path": "quiz", "style": { "navigationBarTitleText": "社区准则小测" } }
+      ]
+    },
+    {
+      "root": "pkg-books",
+      "pages": [
+        { "path": "index", "style": { "navigationBarTitleText": "二手书" } },
+        { "path": "detail", "style": { "navigationBarTitleText": "书籍详情", "enablePullDownRefresh": true } },
+        { "path": "publish", "style": { "navigationBarTitleText": "发布二手书" } },
+        { "path": "mine", "style": { "navigationBarTitleText": "我的二手书" } }
+      ]
+    }
+  ],
+  // #endif
+  "globalStyle": {
+    "navigationBarTitleText": "瓶盖校区",
+    "navigationBarTextStyle": "@navText",
+    "navigationBarBackgroundColor": "@surface",
+    "backgroundColor": "@canvas"
+  },
+  "tabBar": {
+    "color": "@muted",
+    "selectedColor": "@accent",
+    "backgroundColor": "@surface",
+    "borderStyle": "@tabBorder",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "课表", "iconPath": "@scheduleIcon", "selectedIconPath": "@scheduleIconActive" },
+      { "pagePath": "pages/campus/index", "text": "校园", "iconPath": "@campusIcon", "selectedIconPath": "@campusIconActive" },
+      { "pagePath": "pages/me/index", "text": "我的", "iconPath": "@meIcon", "selectedIconPath": "@meIconActive" }
+    ]
+  }
+}

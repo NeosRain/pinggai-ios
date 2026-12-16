@@ -1,0 +1,70 @@
+.community-page {
+  --tl-content-width: 680px;
+  padding-bottom: calc(var(--tl-page-top) + env(safe-area-inset-bottom));
+  overflow-wrap: anywhere;
+}
+
+.community-header { margin-bottom: var(--tl-space-4); }
+.community-page .forum-card { padding: var(--tl-space-4); }
+.community-heading { font-size: 26px; }
+.community-section { margin-top: var(--tl-space-6); }
+.community-caption { display: block; color: var(--tl-muted); font-size: 13px; }
+.community-copy { display: block; margin-top: var(--tl-space-2); white-space: pre-wrap; }
+.community-actions { display: flex; align-items: center; flex-wrap: wrap; gap: var(--tl-space-2); }
+.community-actions + .community-actions { margin-top: var(--tl-space-2); }
+.community-detail { display: flex; align-items: center; justify-content: space-between; gap: var(--tl-space-2); }
+.community-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tl-space-2);
+  margin-bottom: var(--tl-space-3);
+}
+.community-tabs .community-link { flex: 1; justify-content: center; }
+.community-page .community-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  margin: 0;
+  padding: 0 var(--tl-space-2);
+  border-radius: 0;
+  background: transparent;
+  color: var(--tl-accent-text);
+  font: inherit;
+  font-size: 14px;
+  text-align: left;
+  white-space: normal;
+}
+.community-link::after { border: 0; }
+.community-page .community-tabs .community-link {
+  border-radius: var(--tl-radius-button);
+  background: var(--tl-surface);
+  color: var(--tl-muted);
+}
+.community-page .community-tabs .community-link.selected {
+  background: var(--tl-accent-action);
+  color: var(--tl-accent-fg);
+  font-weight: 600;
+}
+.community-page .community-link[disabled] { background: transparent; color: var(--tl-muted); }
+.community-page .action { min-height: 48px; }
+.community-form { display: flex; flex-direction: column; gap: var(--tl-space-4); }
+.community-form label { display: block; font-size: 15px; }
+.community-field {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: var(--tl-space-3);
+  border-radius: var(--tl-radius-button);
+  background: var(--tl-control);
+  color: var(--tl-fg);
+  font: inherit;
+}
+.community-field:focus-within { outline: 2px solid var(--tl-accent-text); }
+.community-textarea { height: 112px; }
+.community-form .community-caption { margin-top: var(--tl-space-1); }
+.community-notice { display: block; padding: var(--tl-space-3) 0; font-size: 14px; }
+.community-tag { color: var(--tl-accent-text); font-size: 13px; }
+
+/* navigator 做主按钮时，内部链接自带文字色会盖过 .action-primary；深色下浅底需要深色字。 */
+.community-page .action-primary:not([disabled]) * { color: var(--tl-accent-fg); }
