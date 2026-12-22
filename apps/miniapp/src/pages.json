@@ -8,6 +8,13 @@
   // #ifdef COMMUNITY
   "subPackages": [
     {
+      "root": "pkg-bank",
+      "pages": [
+        { "path": "index", "style": { "navigationBarTitleText": "本校题库" } },
+        { "path": "practice", "style": { "navigationBarTitleText": "课程刷题" } }
+      ]
+    },
+    {
       "root": "pkg-community",
       "pages": [
         { "path": "index", "style": { "navigationBarTitleText": "社区" } },

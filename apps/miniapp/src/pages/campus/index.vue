@@ -48,6 +48,11 @@ function copyLink(url: string) {
 
 <template>
   <view class="page-content campus-page" :style="pageTheme">
+    <!-- #ifdef COMMUNITY -->
+    <navigator class="system-group system-row campus-bank" url="/pkg-bank/index">
+      <text class="campus-link-copy">本校题库</text><text class="campus-copy-label">按课表刷题 ›</text>
+    </navigator>
+    <!-- #endif -->
     <view v-if="loading" class="campus-intro muted">正在加载校园入口…</view>
     <view v-else-if="error" class="campus-intro muted">{{ error }}</view>
     <view v-else-if="!links.length" class="campus-intro muted">你们学校还没接入，帮我们适配 →</view>
@@ -73,6 +78,7 @@ function copyLink(url: string) {
 </template>
 
 <style scoped>
+.campus-bank { margin-bottom: var(--tl-space-4); font-weight: 600; }
 .campus-intro {
   font-size: 14px;
 }
